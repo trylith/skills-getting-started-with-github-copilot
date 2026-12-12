@@ -59,10 +59,12 @@ section h3 {
 
 .activity-card {
   margin-bottom: 15px;
-  padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #f9f9f9;
+  padding: 18px;
+  border: 1px solid #e0e4ef;
+  border-left: 4px solid #3949ab;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(26, 35, 126, 0.06);
 }
 
 .activity-card h4 {
@@ -72,6 +74,69 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participant-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.participant-heading {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.participant-list {
+  padding-left: 0;
+  list-style: none;
+  color: #4b5563;
+  overflow-wrap: anywhere;
+}
+
+.participant-list li:not(.empty-participants) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+}
+
+.participant-list li:not(.empty-participants)::before {
+  content: "•";
+  color: #3949ab;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.participant-list li > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.cancel-button {
+  flex: 0 0 auto;
+  padding: 5px 9px;
+  border: 1px solid #efb4b4;
+  border-radius: 5px;
+  background-color: #fff5f5;
+  color: #b42318;
+  font-size: 0.8rem;
+}
+
+.cancel-button:hover {
+  background-color: #fee2e2;
+}
+
+.cancel-button:focus-visible {
+  outline: 2px solid #b42318;
+  outline-offset: 2px;
+}
+
+.participant-list .empty-participants {
+  color: #6b7280;
+  font-style: italic;
 }
 
 .form-group {
